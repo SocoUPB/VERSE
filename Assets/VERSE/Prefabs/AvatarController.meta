@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:VERSE/Assets/VERSE/Prefabs/AvatarController.meta
+guid: 7bfa1b88c938c264ba9327137fa5fcc4
+========
+guid: 928bf26aa8e469b408d6c7c85d58c037
+>>>>>>>> develop:VERSE/Assets/VERSE/Scripts/UI/ResearcherMenu/ClientMenu.meta
+folderAsset: yes
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

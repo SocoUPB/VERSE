@@ -1,0 +1,161 @@
+{
+    "BrowLowererL": {
+        "browDownLeft": 0.01
+    },
+    "BrowLowererR": {
+        "browDownRight": 0.01
+    },
+    "CheekPuffL": {
+        "cheekPuff": 0.01
+    },
+    "CheekPuffR": {
+        "cheekPuff": 0.01
+    },
+    "CheekRaiserL": {
+        "cheekSquintLeft": 0.01
+    },
+    "CheekRaiserR": {
+        "cheekSquintRight": 0.01
+    },
+    "ChinRaiserB": {
+        "mouthShrugLower": 0.01
+    },
+    "ChinRaiserT": {
+        "mouthShrugUpper": 0.01
+    },
+    "DimplerL": {
+        "mouthDimpleLeft": 0.01
+    },
+    "DimplerR": {
+        "mouthDimpleRight": 0.01
+    },
+    "EyesClosedL": {
+        "eyeBlinkLeft": 0.01
+    },
+    "EyesClosedR": {
+        "eyeBlinkRight": 0.01
+    },
+    "InnerBrowRaiserL": {
+        "browInnerUp": 0.01
+    },
+    "InnerBrowRaiserR": {
+        "browInnerUp": 0.01
+    },
+    "OuterBrowRaiserL": {
+        "browOuterUpLeft": 0.015
+    },
+    "OuterBrowRaiserR": {
+        "browOuterUpRight": 0.015
+    },
+    "JawDrop": {
+        "jawOpen": 0.01
+    },
+    "JawSidewaysLeft": {
+        "jawLeft": 0.01
+    },
+    "JawSidewaysRight": {
+        "jawRight": 0.01
+    },
+    "JawThrust": {
+        "jawForward": 0.01
+    },
+    "LidTightenerL": {
+        "eyeSquintLeft": 0.01
+    },
+    "LidTightenerR": {
+        "eyeSquintRight": 0.01
+    },
+    "LipCornerDepressorL": {
+        "mouthFrownLeft": 0.01
+    },
+    "LipCornerDepressorR": {
+        "mouthFrownRight": 0.01
+    },
+    "LipCornerPullerL": {
+        "cheekSquintLeft": 0.01,
+        "eyeSquintLeft": 0.0025,
+        "mouthSmileLeft": 0.01
+    },
+    "LipCornerPullerR": {
+        "cheekSquintRight": 0.01,
+        "eyeSquintRight": 0.0025,
+        "mouthSmileRight": 0.01
+    },
+    "LipFunnelerLB": {
+        "mouthFunnel": 0.0025
+    },
+    "LipFunnelerLT": {
+        "mouthFunnel": 0.0025
+    },
+    "LipFunnelerRB": {
+        "mouthFunnel": 0.0025
+    },
+    "LipFunnelerRT": {
+        "mouthFunnel": 0.0025
+    },
+    "LipPressorL": {
+        "mouthPressLeft": 0.01
+    },
+    "LipPressorR": {
+        "mouthPressRight": 0.01
+    },
+    "LipPuckerL": {
+        "mouthFunnel": 0.0025,
+        "mouthPucker": 0.0065
+    },
+    "LipPuckerR": {
+        "mouthFunnel": 0.0025,
+        "mouthPucker": 0.0065
+    },
+    "LipStretcherL": {
+        "mouthStretchLeft": 0.01
+    },
+    "LipStretcherR": {
+        "mouthStretchRight": 0.01
+    },
+    "LipSuckLB": {
+        "mouthRollLower": 0.005
+    },
+    "LipSuckLT": {
+        "mouthRollUpper": 0.005
+    },
+    "LipSuckRB": {
+        "mouthRollLower": 0.005
+    },
+    "LipSuckRT": {
+        "mouthRollUpper": 0.005
+    },
+    "LipsToward": {
+        "mouthClose": 0.01
+    },
+    "LowerLipDepressorL": {
+        "mouthLowerDownLeft": 0.01
+    },
+    "LowerLipDepressorR": {
+        "mouthLowerDownRight": 0.01
+    },
+    "MouthLeft": {
+        "mouthLeft": 0.01
+    },
+    "MouthRight": {
+        "mouthRight": 0.01
+    },
+    "NoseWrinklerL": {
+        "noseSneerLeft": 0.01
+    },
+    "NoseWrinklerR": {
+        "noseSneerRight": 0.01
+    },
+    "UpperLidRaiserL": {
+        "eyeWideLeft": 0.01
+    },
+    "UpperLidRaiserR": {
+        "eyeWideRight": 0.01
+    },
+    "UpperLipRaiserL": {
+        "mouthUpperUpLeft": 0.01
+    },
+    "UpperLipRaiserR": {
+        "mouthUpperUpRight": 0.01
+    }
+}
