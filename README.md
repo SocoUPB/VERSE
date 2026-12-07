@@ -132,4 +132,4 @@ Users are responsible for obtaining and complying with these licenses when recon
 
 If you use VERSE in academic work, please cite:
 
-> tba
+> Rehmer, Torben; Rehmer, Lennart; Rose, Robert; Waldvogt, Fabian; Caruana, Nathan; and Trier, Matthias, "VERSE: A Virtual Environment For Research On Social Experiences - Theory, Co-Design and Evaluation of a Researcher-Centric Social VR System" (2026). *ECIS 2026 Proceedings*. 36. [https://aisel.aisnet.org/ecis2026/cog_hbis/cog_hbis/36](https://aisel.aisnet.org/ecis2026/cog_hbis/cog_hbis/36)
